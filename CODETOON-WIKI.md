@@ -1,4 +1,4 @@
-# Welcome to CODETOON
+# CODETOONへようこそ
 
 > CODETOONとは
 
@@ -11,3 +11,93 @@ CODETOONとはTOON言語を使って遊ぶゲームのことである。
 
 
 > このゲームの目的
+
+2020年度、日本ではプログラミング、情報処理が小学生から高校生の間で必修化となった。<br>
+これは文部科学省が正式に定めたものであり、「コンピュータの仕組みを理解するため」や「問題発見力や問題解決力を身に付けるため」が目的とされている。<br>
+しかし，我々は「アルゴリズムを淡々と理解させるだけでは学生たちのモチベーションに繋がらないのではないか」と考えた．この問題を解決するには，すぐ目に見える実績と達成感に加え，友人と知識をぶつけ合い「○○君より上へ」という競争心が何よりモチベーションになるのではないかと考えた．<br>
+そこで、以上の条件を満たす言語とゲーム、「ＣＯＤＥＴＯＯＮ」が誕生した。
+
+>関数紹介
+
+### `attack(Memory m)`
+
+* 引数:Memory
+* 戻り値：なし
+* mに攻撃を仕掛ける。成功した場合は対象のMemoryが「赤」になる。
+
+### `attack(Memory m, int pass)`
+
+* 引数:Memory, 対象のMemoryのパスワード
+* 戻り値：なし
+* mに攻撃を仕掛ける。成功した場合（passがmのpassと同値だった場合）は対象のMemoryが「赤」になる。
+
+### `memory[i][c].setPass(int value)`
+
+* エンフォーサー: Memory
+* 引数:int value
+* 戻り値：なし
+* エンフォーサーにPassがなかった場合、valueをPassとして設定する。
+
+### `memory[i][c].setPass(int before, int after)`
+
+* エンフォーサー: Memory
+* 引数:int型のbefore, after
+* 戻り値：なし
+* もし、エンフォーサーの、valueをPassとして設定する。
+
+
+### `recovery(Memory m)`
+
+* 引数:Memory
+* 戻り値：なし
+* 攻撃されたmをリカバリーする。成功した場合は対象のMemoryが「白」になる。
+
+### `recovery(Memory m, int pass)`
+
+* 引数:Memory, 対象のMemoryのパスワード
+* 戻り値：なし
+* 攻撃されたmをリカバリーする。成功した場合（passがmのpassと同値だった場合）は対象のMemoryが「赤」になる。
+
+
+### `memory[i][c].connect()`
+
+* エンフォーサー: Memory
+* 引数:なし
+* 戻り値：なし
+* Passがない場合、エンフォーサーにアクセスする。
+
+
+### `memory[i][c].connect(int pass)`
+
+* エンフォーサー: Memory
+* 引数:pass
+* 戻り値：なし
+* もしエンフォーサーのPassがpassだった場合、アクセスする。
+
+### `for(int value, boolean bool, action){INSIDE}`
+
+* 引数:value, bool, action
+* 戻り値：なし
+* 最初にvalueをインスタンスし、もしboolがtrueならINSIDEを実行する。もし、INSIDEの実行が終わったらactionを実行する。
+
+### `if(boolean b){ INSIDE }`
+
+* 引数:b
+* 戻り値：なし
+* もし、bがtrueならINSIDEを実行する。
+
+### `getW()`
+
+* 引数:なし
+* 戻り値：int型
+* メモリーの幅を取得する。
+
+### `getH()`
+
+* 引数:なし
+* 戻り値：int型
+* メモリーの高さを取得する。
+
+
+
+
