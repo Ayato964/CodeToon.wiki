@@ -18,7 +18,7 @@ CODETOONとはTOON言語を使って遊ぶゲームのことである。
 そこで、以上の条件を満たす言語とゲーム、「ＣＯＤＥＴＯＯＮ」が誕生した。
 
 >関数紹介
-
+## Ver ~ 1.4.0
 ### `attack(Memory m)`
 
 * 引数:Memory
@@ -98,6 +98,41 @@ CODETOONとはTOON言語を使って遊ぶゲームのことである。
 * 戻り値：int型
 * メモリーの高さを取得する。
 
+## Ver 1.5.x
+
+### `memory[i][c].mode(MODE)`
+* エンフォーサー:Memory
+* 引数:MODEの型引数
+* 戻り値：なし
+*対象のMemoryをMODEに変更する。
 
 
+### `memory[i][c].mode(MODE, pass)`
+* エンフォーサー:Memory
+* 引数:MODEの型引数とpass
+* 戻り値：なし
+*もし対象のPassとpassが正しければ、MemoryをMODEに変更する
 
+### `SaveMemory[i][c].run()`
+* エンフォーサー:SaveMemory
+* 引数:なし
+* 戻り値：なし
+*対象のSaveMemoryを実行する
+
+### `SaveMemory[i][c].run(pass)`
+* エンフォーサー:SaveMemory
+* 引数:pass
+* 戻り値：なし
+*もし対象のPassとpassが正しければ、SaveMemoryを実行する。
+
+### `SaveMemory[i][c].call()`
+* エンフォーサー:SaveMemory
+* 引数:なし
+* 戻り値：なし
+*SaveMemoryのソースコードを呼び出す。
+
+### `SaveMemory[i][c].call(pass)`
+* エンフォーサー:SaveMemory
+* 引数:pass
+* 戻り値：なし
+*もし対象のPassとpassが正しければ、SaveMemoryのソースコードを呼び出す。
