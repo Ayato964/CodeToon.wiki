@@ -98,7 +98,7 @@ CODETOONとはTOON言語を使って遊ぶゲームのことである。
 * 戻り値：int型
 * メモリーの高さを取得する。
 
-## Ver 1.5.x
+## Ver 1.5.0
 
 ### `memory[i][c].mode(MODE)`
 * エンフォーサー:Memory
@@ -136,3 +136,29 @@ CODETOONとはTOON言語を使って遊ぶゲームのことである。
 * 引数:pass
 * 戻り値：なし
 *もし対象のPassとpassが正しければ、SaveMemoryのソースコードを呼び出す。
+
+## Ver.1.6.0
+
+### `getUpMemory()`
+* 所有:Memory
+* 引数:なし
+* 戻り値：Memory型
+* 実行したメモリーの上のメモリーを取得する
+
+### `getDownMemory()`
+* 所有:Memory
+* 引数:なし
+* 戻り値：Memory型
+* 実行したメモリーの下のメモリーを取得する
+
+### `getLeftMemory()`
+* 所有:Memory
+* 引数:なし
+* 戻り値：Memory型
+* 実行したメモリーの左のメモリーを取得する
+
+### `getRightMemory()`
+* 所有:Memory
+* 引数:なし
+* 戻り値：Memory型
+* 実行したメモリーの右のメモリーを取得する
